@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Museum Ibu Marsinah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+    body { background: #fff9eb; }
+    #root { min-height: 100dvh; }
+    @keyframes toastIn { from { opacity: 0; transform: translateX(-50%) translateY(-8px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+    .auth-split { display: flex; min-height: calc(100dvh - 64px); }
+    .auth-panel-left { display: none; }
+    @media (min-width: 900px) { .auth-panel-left { display: flex; } }
+    .nav-mobile-only { display: flex; }
+    .nav-desktop { display: none; }
+    @media (min-width: 768px) {
+      .nav-mobile-only { display: none !important; }
+      .nav-desktop { display: flex !important; }
+    }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 768px) { .visit-grid { grid-template-columns: 1fr 1fr; } }
+    .dash-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 900px) { .dash-grid { grid-template-columns: 280px 1fr; } }
+    .reveal { opacity: 1; } /* add scroll animations later if you want */
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="text/babel" src="nav.jsx"></script>
+  <script type="text/babel" src="home-page.jsx"></script>
+  <script type="text/babel" src="auth-pages.jsx"></script>
+  <script type="text/babel" src="content-pages.jsx"></script>
+  <script type="text/babel" src="booking.jsx"></script>
+  <script type="text/babel" src="dashboard-pages.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
